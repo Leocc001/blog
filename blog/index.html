@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的技术博客</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">TechBlog</h1>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">首页</a></li>
+                    <li><a href="#articles" class="nav-link">文章</a></li>
+                    <li><a href="#about" class="nav-link">关于</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h2>欢迎来到我的技术世界</h2>
+                <p>分享编程经验与技术见解</p>
+            </div>
+        </section>
+
+        <section id="articles" class="articles-section">
+            <div class="container">
+                <h2>最新文章</h2>
+                <div class="articles-grid">
+                    <article class="article-card" data-category="java">
+                        <div class="article-header">
+                            <h3 class="article-title">深入理解Java并发编程</h3>
+                            <span class="article-category">Java</span>
+                        </div>
+                        <div class="article-meta">
+                            <span class="article-date">2026-06-10</span>
+                            <span class="article-author">作者: 技术博主</span>
+                        </div>
+                        <p class="article-excerpt">探讨Java中多线程编程的核心概念、锁机制以及如何构建高效且安全的并发应用程序...</p>
+                        <button class="read-more-btn" onclick="showArticle('java')">阅读更多</button>
+                    </article>
+
+                    <article class="article-card" data-category="python">
+                        <div class="article-header">
+                            <h3 class="article-title">Python异步编程详解</h3>
+                            <span class="article-category">Python</span>
+                        </div>
+                        <div class="article-meta">
+                            <span class="article-date">2026-06-08</span>
+                            <span class="article-author">作者: 技术博主</span>
+                        </div>
+                        <p class="article-excerpt">介绍Python中asyncio库的使用方法，探讨事件循环、协程以及如何编写高性能异步程序...</p>
+                        <button class="read-more-btn" onclick="showArticle('python')">阅读更多</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="full-article" class="full-article-section hidden">
+            <div class="container">
+                <div id="article-content">
+                    <!-- Full article content will be dynamically inserted here -->
+                </div>
+                <button class="back-btn" onclick="hideArticle()">返回文章列表</button>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>关于我</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>我是一名热衷于技术分享的开发者，专注于后端开发和技术架构。</p>
+                        <p>在这个博客上，我将分享我对不同编程语言和框架的理解和实践经验。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 我的技术博客. 版权所有.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
